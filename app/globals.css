@@ -1,0 +1,103 @@
+@import "tailwindcss";
+
+@theme {
+  --color-canvas: #f3f6f5;
+  --color-ink: #122c27;
+  --color-muted: #50645f;
+  --color-line: #dce6e2;
+  --color-accent: #176653;
+  --color-accent-soft: #e9f4ef;
+}
+
+body {
+  @apply min-h-screen bg-canvas text-ink antialiased;
+  font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", sans-serif;
+}
+
+button:not(:disabled), select:not(:disabled) {
+  cursor: pointer;
+}
+
+:focus-visible {
+  @apply outline-2 outline-offset-2 outline-accent;
+}
+
+.brand-mark {
+  @apply grid h-8 w-8 content-center gap-0.75 rounded-lg bg-accent px-2;
+}
+
+.brand-mark i, .empty-icon i {
+  @apply block h-0.5 rounded-full bg-current;
+}
+
+.brand-mark i {
+  @apply text-white;
+}
+
+.brand-mark i:last-child, .empty-icon i:last-child {
+  @apply w-2/3;
+}
+
+.mode {
+  @apply inline-flex shrink-0 items-center gap-1.5 rounded-full border border-line bg-canvas px-2.5 py-1 text-xs font-medium text-muted;
+}
+
+.mode i {
+  @apply h-1.5 w-1.5 rounded-full bg-accent;
+}
+
+.panel {
+  @apply overflow-hidden rounded-2xl border border-line bg-white shadow-[0_2px_5px_#122c2708];
+}
+
+.panel-header {
+  @apply flex min-h-15 items-center justify-between gap-3 border-b border-line px-5 sm:px-6;
+}
+
+.text-button {
+  @apply rounded text-sm font-medium text-accent hover:underline disabled:opacity-50;
+}
+
+.input-wrap {
+  @apply rounded-xl border border-line bg-canvas/40 focus-within:border-accent focus-within:ring-1 focus-within:ring-accent;
+}
+
+.input-wrap textarea {
+  @apply rounded-t-xl focus-visible:outline-none;
+}
+
+.sample {
+  @apply inline-flex items-center rounded-lg border border-line bg-white px-2.5 py-1.5 text-xs font-medium leading-5 text-muted hover:border-accent disabled:opacity-50;
+}
+
+.sample[aria-pressed="true"] {
+  @apply border-accent bg-accent-soft text-accent;
+}
+
+.primary {
+  @apply inline-flex items-center gap-2 rounded-lg bg-accent px-4 py-2.5 text-sm font-semibold text-white hover:bg-emerald-900 disabled:bg-slate-100 disabled:text-slate-500;
+}
+
+.result-tile {
+  @apply min-w-0 rounded-lg bg-canvas px-3 py-2.5;
+}
+
+.select {
+  @apply mt-1 block w-full rounded border border-line bg-white p-1.5 text-sm text-ink;
+}
+
+.intent {
+  @apply rounded-full bg-accent-soft px-2.5 py-1 text-xs font-medium text-accent;
+}
+
+.quote {
+  @apply rounded-r-lg border-l-2 border-accent/30 bg-canvas px-3 py-2 wrap-anywhere;
+}
+
+.quote strong {
+  @apply mr-2 text-xs font-medium text-accent;
+}
+
+.empty-icon {
+  @apply mx-auto grid h-13 w-13 content-center gap-1.25 rounded-xl bg-accent-soft px-4 text-accent;
+}
