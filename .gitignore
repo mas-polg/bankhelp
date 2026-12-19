@@ -1,0 +1,38 @@
+# Dependencies and build output
+node_modules/
+.next/
+out/
+coverage/
+*.tsbuildinfo
+next-env.d.ts
+
+# Local environment and credentials
+.env
+.env.local
+.env.*
+.envrc
+!.env.example
+*.env
+*.env.local
+*.pem
+*.key
+*.p12
+*.pfx
+.npmrc
+.netrc
+*api-key*
+*api_key*
+*[Aa][Pp][Ii][Kk][Ee][Yy]*
+*supabase-key*
+*supabase_key*
+*[Ss][Uu][Pp][Aa][Bb][Aa][Ss][Ee][Kk][Ee][Yy]*
+*credentials*.json
+*secrets*.json
+secrets/
+supabase/.branches/
+supabase/.temp/
+
+# Local case records and OS metadata
+.case-records/
+.model-case-records/
+.DS_Store
